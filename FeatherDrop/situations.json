@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "prompt": "Warm up. Just get it over.",
+    "hint": "Anywhere on their side counts.",
+    "zone": [6.9, 13.4],
+    "opponentX": 10,
+    "hitHeight": 2.6,
+    "maxTime": null,
+    "lesson": "Notice the shuttle drops far steeper than you aimed. That's air, not gravity."
+  },
+  {
+    "id": 2,
+    "prompt": "They're camped at the net. Push them back.",
+    "hint": "Land it deep — past 11 m.",
+    "zone": [11, 13.4],
+    "opponentX": 7.8,
+    "hitHeight": 2.6,
+    "maxTime": null,
+    "lesson": "A flat, hard drive dies mid-court. Drag eats speed fastest when you're fastest. You need height, not power."
+  },
+  {
+    "id": 3,
+    "prompt": "They're stuck at the back. Bring them forward.",
+    "hint": "Land it short — just over the net.",
+    "zone": [6.9, 8.6],
+    "opponentX": 12.2,
+    "hitHeight": 2.6,
+    "maxTime": null,
+    "lesson": "A soft shot stops dead almost immediately. On a ball this would sail long — the shuttle just quits."
+  },
+  {
+    "id": 4,
+    "prompt": "They're out of position. Finish it.",
+    "hint": "Land it in, and land it fast — under 1.2 s.",
+    "zone": [9, 13.4],
+    "opponentX": 9.5,
+    "hitHeight": 3.1,
+    "maxTime": 1.2,
+    "lesson": "You hit that at around 350 km/h. It arrived at maybe 45. The shuttle threw away most of its speed in half a second."
+  },
+  {
+    "id": 5,
+    "prompt": "Match point. They read your clear.",
+    "hint": "Drop it tight — between 6.9 and 8.0 m.",
+    "zone": [6.9, 8],
+    "opponentX": 12.6,
+    "hitHeight": 2.6,
+    "maxTime": null,
+    "lesson": "Precision is easy once you stop thinking like a ball. Tiny power, and the air does the braking for you."
+  },
+  {
+    "id": 6,
+    "prompt": "Free play.",
+    "hint": "No target. Ghost ball on — hit anything and see what the shot teaches.",
+    "zone": null,
+    "opponentX": 11,
+    "hitHeight": 2.6,
+    "maxTime": null,
+    "lesson": "The blue line is the same hit with no air. That gap is the entire sport."
+  }
+]

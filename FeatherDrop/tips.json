@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "type": "smash",
+    "title": "Steep beats hard",
+    "text": "Contact the shuttle in front of your body, not directly overhead. That's what creates the downward angle. Adding more arm speed mostly feeds the drag — the shuttle arrives at a fraction of the speed it left at either way."
+  },
+  {
+    "id": 2,
+    "type": "smash",
+    "title": "Why smashes are defended",
+    "text": "A smash loses most of its speed before it reaches your opponent. That's why a good defender can block one back — they're not reacting to 350 km/h, they're reacting to maybe 50."
+  },
+  {
+    "id": 3,
+    "type": "drive",
+    "title": "Drives are for midcourt",
+    "text": "A flat drive is a rally shot, not a way to push someone to the back. Use it to keep the shuttle below net height so your opponent has to lift — then attack the lift."
+  },
+  {
+    "id": 4,
+    "type": "drive",
+    "title": "Flat shots die early",
+    "text": "You just watched a hard flat hit fall short. Drag scales with the square of speed, so the faster and flatter you hit, the more the air takes. Length comes from height, not power."
+  },
+  {
+    "id": 5,
+    "type": "clear",
+    "title": "Clears buy you time",
+    "text": "A high clear gives you the seconds you need to get back to base position. The steep, almost vertical drop is also awkward to attack, which is why the defensive clear is the standard reset shot."
+  },
+  {
+    "id": 6,
+    "type": "clear",
+    "title": "Same swing, different shot",
+    "text": "Good players hit clears, drops and smashes from an identical preparation. Your opponent can't read the shot until contact — the deception is in the last few centimetres of the swing."
+  },
+  {
+    "id": 7,
+    "type": "drop",
+    "title": "Drops need touch, not power",
+    "text": "You barely have to hit a drop — the air does the braking. Slow the racket head at contact and let the shuttle fall. Trying to place it with power almost always sends it long."
+  },
+  {
+    "id": 8,
+    "type": "drop",
+    "title": "Tight is better than short",
+    "text": "A drop that lands near the net but sits up is easier to attack than one that lands slightly deeper but falls steeply. Aim for the shuttle dropping vertically, not for the shortest distance."
+  },
+  {
+    "id": 9,
+    "type": "net",
+    "title": "Take it early and high",
+    "text": "Most net errors come from reaching the shuttle late and having to hit upward. Move in earlier and meet it closer to the tape — then you're hitting down, not scooping."
+  },
+  {
+    "id": 10,
+    "type": "net",
+    "title": "Racket up",
+    "text": "At the net there's no time for a backswing. Keep the racket head up and in front so the shot is a push or a tap, not a swing."
+  },
+  {
+    "id": 11,
+    "type": "out",
+    "title": "Height gives length",
+    "text": "When a clear goes out, the instinct is to hit softer next time. Usually the fix is to hit higher instead — the shuttle needs a steep arc, and drag will bring it down well before a ball would land."
+  },
+  {
+    "id": 12,
+    "type": "out",
+    "title": "Watch the back tramlines",
+    "text": "In singles the back line is the outer one; in doubles the service court is shorter but the rally court is the same. Long serves out the back are the most common doubles fault."
+  },
+  {
+    "id": 13,
+    "type": "general",
+    "title": "Get back to base",
+    "text": "After every shot, move back toward the middle of your half. Most points are lost by being out of position rather than by hitting a bad shot."
+  },
+  {
+    "id": 14,
+    "type": "general",
+    "title": "The shuttle always slows down",
+    "text": "Whatever you hit, the air takes most of the speed within the first half second. Once you stop thinking of it as a ball, placement starts to matter far more than power."
+  },
+  {
+    "id": 15,
+    "type": "general",
+    "title": "Feathers vs plastic",
+    "text": "Feather shuttles decelerate harder than plastic ones, so they play shorter and drop steeper. If your clears suddenly sail long, check what you're playing with."
+  }
+]
